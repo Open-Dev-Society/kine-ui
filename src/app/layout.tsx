@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://kine-ui.opendevsociety.org";
+const siteUrl = "https://kineui.opendevsociety.org";
 
 export const metadata: Metadata = {
   title: {
@@ -83,7 +83,7 @@ export default function RootLayout({
               applicationCategory: "DeveloperApplication",
               operatingSystem: "Web",
               description: "Open-source hand gesture components for React. Spatial computing primitives powered by MediaPipe WebAssembly.",
-              url: "https://kine-ui.opendevsociety.org",
+              url: "https://kineui.opendevsociety.org",
               author: {
                 "@type": "Organization",
                 name: "Open Dev Society",

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = "https://kine-ui.opendevsociety.org";
+    const baseUrl = "https://kineui.opendevsociety.org";
 
     return [
         {

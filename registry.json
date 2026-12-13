@@ -1,7 +1,7 @@
 {
     "$schema": "https://ui.shadcn.com/schema/registry.json",
     "name": "kine-ui",
-    "homepage": "https://kine-ui.opendevsociety.org",
+    "homepage": "https://kineui.opendevsociety.org",
     "items": [
         {
             "name": "air-cursor",

@@ -98,7 +98,7 @@ export default async function Image() {
                         textTransform: "uppercase",
                     }}
                 >
-                    <span>kine-ui.opendevsociety.org/docs</span>
+                    <span>kineui.opendevsociety.org/docs</span>
                     <span>Open Dev Society</span>
                 </div>
             </div>

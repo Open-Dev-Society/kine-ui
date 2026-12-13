@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const title = "Air Cursor";
 const description = "Track your index finger to control a spatial cursor on screen. Pinch your thumb and index finger together to click. Zero latency, GPU-accelerated hand tracking.";
-const url = "https://kine-ui.opendevsociety.org/docs/air-cursor";
+const url = "https://kineui.opendevsociety.org/docs/air-cursor";
 
 export const metadata: Metadata = {
     title,
