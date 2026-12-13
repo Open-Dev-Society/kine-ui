@@ -3,7 +3,7 @@ import { CodeBlock } from "@/components/ui/CodeBlock";
 
 const title = "Architecture";
 const description = "How Kine UI works under the hood — the zero-server pipeline from webcam to MediaPipe WASM to hand landmarks to React components, all in under 16ms.";
-const url = "https://kine-ui.vercel.app/docs/architecture";
+const url = "https://kineui.opendevsociety.org/docs/architecture";
 
 export const metadata: Metadata = {
     title,

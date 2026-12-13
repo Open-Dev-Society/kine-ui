@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Navbar } from "@/components/ui/Navbar";
-import { Analytics } from "@vercel/analytics/next"
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,7 +13,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://kine-ui.vercel.app";
+const siteUrl = "https://kineui.opendevsociety.org";
 
 export const metadata: Metadata = {
   title: {
@@ -84,7 +83,7 @@ export default function RootLayout({
               applicationCategory: "DeveloperApplication",
               operatingSystem: "Web",
               description: "Open-source hand gesture components for React. Spatial computing primitives powered by MediaPipe WebAssembly.",
-              url: "https://kine-ui.vercel.app",
+              url: "https://kineui.opendevsociety.org",
               author: {
                 "@type": "Organization",
                 name: "Open Dev Society",
@@ -104,7 +103,6 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased font-sans bg-[#0a0a0a] text-white min-h-screen flex flex-col selection:bg-white/10`}
       >
-        <Analytics/>
         <Navbar />
         <div className="flex-1 flex flex-col">
           {children}

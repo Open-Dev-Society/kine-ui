@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const title = "Swipe Area";
 const description = "Detect high-velocity horizontal hand swipes to navigate between content. Gesture-driven carousels and galleries with configurable velocity thresholds.";
-const url = "https://kine-ui.vercel.app/docs/swipe-area";
+const url = "https://kineui.opendevsociety.org/docs/swipe-area";
 
 export const metadata: Metadata = {
     title,

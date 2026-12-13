@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const title = "Pinch to Zoom";
 const description = "Use both hands to pinch and zoom DOM elements with bimanual gesture tracking. Scale images, maps, and components with natural two-hand gestures.";
-const url = "https://kine-ui.vercel.app/docs/pinch-to-zoom";
+const url = "https://kineui.opendevsociety.org/docs/pinch-to-zoom";
 
 export const metadata: Metadata = {
     title,

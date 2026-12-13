@@ -12,7 +12,7 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
                         headline: "Kine UI Documentation",
                         description:
                             "Technical documentation for Kine UI — open-source hand gesture components for React powered by MediaPipe WebAssembly.",
-                        url: "https://kine-ui.vercel.app/docs",
+                        url: "https://kineui.opendevsociety.org/docs",
                         author: {
                             "@type": "Organization",
                             name: "Open Dev Society",

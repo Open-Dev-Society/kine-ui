@@ -10,6 +10,8 @@ async function getStarCount(): Promise<number | null> {
       headers: {
         Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
         Accept: "application/vnd.github+json",
+        // GitHub rejects requests without a User-Agent (403); a Worker's fetch sends none.
+        "User-Agent": "Kine-UI-App",
       },
       next: { revalidate: 3600 },
     });

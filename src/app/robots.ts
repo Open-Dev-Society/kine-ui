@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
                 allow: "/",
             },
         ],
-        sitemap: "https://kine-ui.vercel.app/sitemap.xml",
+        sitemap: "https://kineui.opendevsociety.org/sitemap.xml",
     };
 }
