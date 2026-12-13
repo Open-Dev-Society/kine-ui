@@ -4,7 +4,7 @@ import { Terminal, Lightbulb } from "lucide-react";
 
 const title = "Installation";
 const description = "Set up Kine UI in your Next.js project. Install the CLI, add the KineProvider, and start building gesture-driven interfaces in under 2 minutes.";
-const url = "https://kine-ui.vercel.app/docs/installation";
+const url = "https://kine-ui.opendevsociety.org/docs/installation";
 
 export const metadata: Metadata = {
     title,

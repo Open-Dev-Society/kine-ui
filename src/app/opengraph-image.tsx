@@ -104,7 +104,7 @@ export default async function Image() {
                         textTransform: "uppercase",
                     }}
                 >
-                    <span>kine-ui.vercel.app</span>
+                    <span>kine-ui.opendevsociety.org</span>
                     <span>MediaPipe · Framer Motion · WebAssembly</span>
                 </div>
             </div>

@@ -10,7 +10,7 @@ import fetch from "node-fetch";
 import { execSync } from "child_process";
 
 // Kine UI public registry URL
-const REGISTRY_URL = "https://kine-ui.vercel.app/r/styles/default";
+const REGISTRY_URL = "https://kine-ui.opendevsociety.org/r/styles/default";
 
 const program = new Command();
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 const title = "Air Scroll";
 const description = "Scroll web pages hands-free by tracking palm position. Move your hand up or down to control scroll direction and speed with configurable sensitivity.";
-const url = "https://kine-ui.vercel.app/docs/air-scroll";
+const url = "https://kine-ui.opendevsociety.org/docs/air-scroll";
 
 export const metadata: Metadata = {
     title,
